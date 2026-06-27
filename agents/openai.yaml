@@ -1,0 +1,4 @@
+interface:
+  display_name: "Phase Workflow Orchestrator"
+  short_description: "Coordinate staged project work with lean handoffs."
+  default_prompt: "Use $phase-workflow-orchestrator to plan and run the next project phase with concise handoff files."
